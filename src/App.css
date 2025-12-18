@@ -1,0 +1,33 @@
+.app{
+  text-align: center;
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
+    min-height: 100vh;
+    color: #000;
+}
+nav{
+    text-align: center;
+    background-color: aqua;
+    margin: auto;
+    padding: 1rem 2rem;
+}
+nav ul{
+  text-align: center;
+    display: flex;
+    gap: 2rem;
+    list-style:none;
+    padding: auto;
+}
+input{
+    background-color: blueviolet;
+}
+form{
+    background-color: aquamarine;
+    text-align:center ;
+}
+h1{
+    background-color: chocolate;
+}
+p{
+    color: antiquewhite;
+}
